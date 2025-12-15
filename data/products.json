@@ -1,0 +1,50 @@
+[
+  {
+    "id": "p1",
+    "name": "Pixies Pro Jersey 2025",
+    "team": "pixies",
+    "price": 59.99,
+    "image": "/assets/teams/pixies_jersey.png",
+    "category": "Jersey"
+  },
+  {
+    "id": "p2",
+    "name": "Pixies Hoodie",
+    "team": "pixies",
+    "price": 79.99,
+    "image": "/assets/teams/pixies_hoodie.png",
+    "category": "Hoodie"
+  },
+  {
+    "id": "s1",
+    "name": "Syndicates Black Ops Jersey",
+    "team": "syndicates",
+    "price": 59.99,
+    "image": "/assets/teams/syn_jersey.png",
+    "category": "Jersey"
+  },
+  {
+    "id": "t1",
+    "name": "TAG Golden Authentic Jersey",
+    "team": "tag",
+    "price": 64.99,
+    "image": "/assets/teams/tag_jersey.png",
+    "category": "Jersey"
+  },
+  {
+    "id": "n1",
+    "name": "Noobz 'Underdog' Jersey",
+    "team": "noobz",
+    "price": 55.00,
+    "image": "/assets/teams/noobz_jersey.png",
+    "category": "Jersey"
+  },
+  {
+    "id": "n2",
+    "name": "Noobz Snapback Cap",
+    "team": "noobz",
+    "price": 29.99,
+    "image": "/assets/teams/noobz_cap.png",
+    "category": "Accessories"
+  }
+]
